@@ -565,6 +565,19 @@
                 type="application/octet-stream" />
         </item>
 
+        <item>
+            <title>Version 1.10.1</title>
+            <pubDate>Sat, 05 Dec 2026 19:54:53 +0000</pubDate>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>1.10.1</sparkle:shortVersionString>
+            <description><![CDATA[<html><head><style>body{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif;font-size:13px;color:#1c1c1e;background:#fff;margin:0;padding:14px 18px 10px;line-height:1.6}ul{margin:0;padding-left:18px}li{margin-bottom:6px}b{color:#6d28d9}</style></head><body><ul><li>Folder layouts: every card now gets its own card folder, even one you haven't named yet (it uses the clips' file prefix, or CARD and the time). Naming a card on its lane moves its folder, also when you type the name after the card has finished copying. A finished card's name no longer snaps back to the old name.</li></ul></body></html>]]></description>
+            <enclosure
+                url="https://github.com/Xtron6/-cardrunner-releases/releases/download/v1.10.1/CardRunner-1.10.1.dmg"
+                sparkle:edSignature="AlfcmEl6XlQVJI79vc84PvucXW5jTpdNl2UwoLyJ2psbBM8ypHtF4S3huAbifd6ZGcH7SivUSP0MSGFDvI+1AQ=="
+                length="28320917"
+                type="application/octet-stream" />
+        </item>
+
         <!-- ── Each new release gets one <item> block added here ── -->
         <!-- The release.sh script does this automatically           -->
 
